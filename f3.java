@@ -3,6 +3,7 @@ package types;
 public class Lion extends Parentex {
 
 	void care() {
+        System.out.println("hi lion");
 		System.out.println("taking care of cub");
 	}
 
